@@ -7,7 +7,7 @@ description: La saison 2026 marque un véritable tournant dans l’histoire du
   changements, avec le départ de plusieurs pilotes emblématiques qui ont marqué
   la catégorie reine au fil des années. Retour sur ceux qui laisseront un grand
   vide sur la grille de départ. 
-cover: /uploads/images.jpg
+cover: /uploads/6b0470d56f25f214ba3d7aef_gng_1365339_hires.jpeg
 tags:
   - MotoGP
   - Marquez
