@@ -6,12 +6,13 @@ description: >
   La Ligue des Champions est de retour ce mardi 8 décembre. Les Parisiens vont
   affronter Aston Villa dans le cadre de la sixième journée de phase de ligue,
   lors d'un nouveau duel franco-anglais.
+cover: /uploads/6218d.jpg
 tags:
   - football
   - PSG
   - LiguedesChampions
-featured: false
-draft: true
+featured: true
+draft: false
 ---
 Solidement installé à la deuxième place du classement de Ligue des Champions, le Paris Saint-Germain aborde ce match face à Aston Villa avec ambition. 
 
